@@ -1,0 +1,33 @@
+# judul: Let It Go - Frozen
+# bpm: 592
+[qtih]-H-s-h---H-----[*WTh]-H-s-H---h---P-[(EYg]-h-P-g---h---P-[^qED]-------S-------
+[qtih]-H-s-h---H-----[*WTH]-h-s-H---h---P-[(g]E[Yh]-P-g---h---P-[^qED]-------[Pd]-----P-
+[4iOs]-8-[qiOs]-W-[tiOs]---[iOs]-[iOs]-[!iOs]-[%P]-[*iO]-[qiO]-W-t-[iO]-[iO]-[@oP]-[^oP]-(-[woP]-E-O-o-[Yi]-^-q-E-q-T-E-[qO]-[^P]-
+[4iOs]-[8iOs]-q-[WiOs]-[tiOs]-W-[iOD]-[iOD]-!-[%iOs]-*-q-W-t-[iO]-[iO]-[@oP]-[^s]-(-w-E-P-O-[YP]-^-q-E-q-y-E-q-^-
+4-8-[qiOs]-[WiOs]-t-[iOD]-W-[Osg]-!-[%OsD]-*-[qOs]-W-D-t-o[PD]@-[^oPD]-(-[woPS]-E-[os]-w-S-[^Ys]-q-E-q-T-E-q-^-
+[48q]---[iOs]-[iOs]-[qWtP]-O---[@oP]-[^(]---[os]-[(os]-[wEP]-O-w-i-^{1.621}^qEyqEyiPdiPdgJzgJzcBz-{1.001}J-------
+[@Y]i[^o]-[(ioP]-[wioP]-E-[oPD]-Y-[oPD]-E-[YoP]-w-[YoP]-(-[oPD]-^-[OSg]-!-%-[*Og]-[qD]-[Og]-[WOg]-[WTi]-D-[WTiOSg]-h---[WO][TiSH]--h-[WT]-[oPh]-
+@-^{0.988}-[(YoP]-[wYoP]-E{1}-[oPD]-Y-[oPD]-E-[YoP]-w-[YoP]-(-[oPD]-^-[OSg]-!-%-[*Ti]-[%W]-[*Ti]-[%W]-[*Ti]-[%W]-[!Ti]-[%W]-[*Ti]-[%W]-[*Ti]-%-[*D]-[%OSg]-
+[!*]-[%OSh]-*-%-[*OSDH]-%-*-%-[!*W]T[%Y]O[!*O]S[%D]H[!*]-g-h-[sDH]-W-Y-O-Y-O-[YD]-[OD]-[YhJ]-(-E-Y-E-[YoPD]-E-[YH]-[Eh]-
+[qOg]-[tOg]-i-[tOg]-[iOg]-[th]-q-[OSDH]-*-[WO]-[TH][SD][WO]-T-[Wg]-[Th]-[WsDH]-W-Y-O-Y-O-[YD]-[OH]-[YDhJ]-(-E-Y-E-[YoPD]-E-[YH]-[EJ]-
+[qgHl]-[tgHl]-i-[tgHl]-[igHL]-t-[igHl]-t-[*SgJ]-W-T-[WTSgH]---T-W-*-[%DHlZ]---(-[WsDHl]-t-(-[@(PDhJ]---[wE]Y[PDh]J[PDh]---[ODH]-Y-[ODH]-E-
+[4qDHlZ]---q-[WsgHl]-t-W-[!*OSgH]---[*W]T[OSD]H[OSD]---T-W-[OSH]-W-[18osDh]---8-[wosD]-t-w-[7IaD]---[7(]Q[rYI]a[rYI]a[DGk]-r-----s-
+[!%*OS]---[OS]-s-[OS]-s-[OS]-[OS]-s-[YO]---O-[SH]-O-[SH]-s-[%(W]---[%(WY]---[%(WO]-D-[%(WH]-[PDJ]-[@^(]-D-[@^(P]-D-[@^(J]-H-[@^(h]-[OsH]-
+[48q]---[48qWt]-[Wt]-[48qWt]-[Wt]-[48q]-[Wt]-[!%*]-[qW]-[!%*qW]---[!%*]---[!%*qW]---[@^(w]EY-[@^(wEY]-T-[@^(]-t-[@^(]-[*qE]-[4^]---[4^]---[4^]---[4^W]-E-
+[48qWt]---[48qWt]-[Wt]-[48q]-Y-[48q]-w[Ei][@^(]-[wEY]-[@^(]---[@(]-^-[@(wEY]-^-[^E][Yi]O-[EYiO]-[EYio]-^-[Eyi]-^-[^Eyi]---^-[^Z]zJgDd[^P]i[^Y]yEq
+[@Y]i[^o]-[(ioP]-[wioP]-E-[oPD]-Y-[oPD]-E-[YoP]-w-[YoP]-(-[oPD]-^-[OSg]-!-%-[*OD]-[qOSg]---[WOD]-[WTi]-[OSg]-[WTi]-[OSh]---[WO][TiSH]--[PSJ]-[WT]-[oPD]-
+@-^-[(YoP]-[wYoP]-E-[oPD]-Y-[oPD]-E-[YoP]-w-[YoP]-(-[oPD]-^-[Osg]-!-%-[*WTi]-%-*-[!*OSh]---[!*]-[!*OSgH]---[!*]-%-[!*W]T[%Y]O[!*O]S[%D]H
+[!*H]L[%Z]V[!*V]L[%Z]V[!*]-[gc]-[hv]-[HlZV]-[%(]W[TOs]D[sDH]O||t-[YD]-[WYD]-[@(PJ]-[(w]E[iPD]h[DhJ]P------[YOH]-[Eoh]-[4qiOsg]-[iOsg]-[qWt]-[iOsg]-[ig]-[qoh]-8-[4OsgH]-
+[!*]-[PJ]-[OH]-*-q-[Wig]-[Toh]-[%OsDH]-(W[tOs]D[sDH]O--t-[YD]-[Wsl]-[@(PDhJ]-[(w]E[PDh]J[JZv]B[JZv]-----[YHV]-[EJB]-[4qsgHl]-[sgHl]-[qWt]-[sgHl]-[SgHL]-q-[8sgHl]-4-
+[!*PSgJ]---*-[qWTOSH]---*-%-!-[%DHlZ]---(-[WsDHl]-t-(-[@(PDhJ]---[wE]Y[PDh]J[PDh]---[ODH]-Y-[ODH]-E-[4qDHlZ]---q-[WsgHl]-t-W-[!*OSgH]---
+[*W]T[OSg]H[OSg]---T-W-[OSgH]-W-[18osDh]---8-[wosD]-t-w-[7IaD]-----7-[7QrY]-7-O-p-P-a-[!%*T]-I-O-I-a-P-O-I-
+[!%*u]-I-O-[*i]-I-O-[%E]-t-[!*S]G[%H]G[!*k]J[%H]G[!*f]G[%H]g[!*G]H[%a]s[!*S]G[%H]G[!*k]J[%H]G[!*f]G[%H]g[!*G]H[%k]l[!%*SHL]---[TOS]-[tOs]-[*WT]-[TOS]-!-[%*YOD]-
+--[iSg]-*-[ISG]-[WT]-[OH]-!-[%*aSk]---[PSJ]-*-[OSH]-[WT]-[ISG]-!-[%*OSH]---[*E]-W-[*t]-W-[*T]-W-*-[!%*]---[TOS]-[tOs]-[*WT]-[TOS]-!-[%*YOD]-
+--[iSg]-*-[ISG]-[WT]-[OH]-!-[%*aSk]---[PSJ]-*-[OSH]-[WT]-[ISG]-!-[%*aSk]---[*EPSJ]-[WOSH]-[*tPSJ]-[WOSH]-[*T]-W-*-[@^(]---[YPD]-[yPd]-[(EY]-[YPD]-@-[^(iPg]-
+--[oDh]-(-[ODH]-[EY]-[PDJ]-@-[^(SHL]---[sDl]-(-[PDJ]-[EY]-[ODH]-@-[^(PDJ]---T-E-[(y]-E-[(Y]-E-(-[4q]---[sgHl]-[sgHl]-[qWtsgl]---[!sgHl]-[*sgHl]-
+--*-[qWTOSH]-[OSgH]---!-[*OSgH]---[@(PDhJ]---[@(OH]-[PJ]-[@(]-[sl]-[@(]-[SgJL]-^---[^c]LJg[^g]SPi[^i]TEq[4Ti]O[*Sg]J[4Lc]B[*L]-4-L-L-[lZVm]-
+[%(]W[tsD]H[DHl]s||t-[YD]-[EYD]-[@(PJ]-[(w]E[YPD]h[DhJ]P------[YOH]-[Eoh]-[4qiOsg]-[iOsg]-[qWt]-[iOsg]-[ig]-[qoh]-8-[4OsgH]-[!*]-[PJ]-[OH]-*-q-[Wig]-[Toh]-[%OsDH]-
+(W[tOs]D[sDH]O--t-[YD]-[Wsl]-[@(PDhJ]-[(w]E[PDh]J[JZv]B[JZv]-----[YgV]-[EhB]-[4qsgHl]-[sgHl]-[qWt]-[sgHl]-[SgHL]-q-[8sgHl]-4-[!*PSgJ]---*-[qWTOSH]---*-%-!-
+[%DHlZ]---8-[WsDHl]-t-(-[@(PDhJ]---[wE]Y[PDh]J[PDh]---[ODH]-Y-[ODH]-E-[4qDHlZ]---q-[WsgHl]-t-W-[!*OSDH]---OSDHHLZVT-W-[OSgH]-W-
+[18osDh]---8-[wOsDH]-t-w-[7DGkZ]---[7(]Q[rYI]a[rYI]a[DGk]a[DGk]Z[kCn]Z[ZCn]Cn|||||||k-[!%*OS]---[OS]-s-[OS]-s-[OS]-[OS]-s-[YO]-----
+--------cc---------------------------

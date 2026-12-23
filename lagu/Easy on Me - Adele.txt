@@ -1,0 +1,34 @@
+# judul: Easy on Me - Adele
+# bpm: 284
+[qisgl]---i-gl[qish]-i[sf]-i[sg]-[9ysg]---y--[sg][9ysh]-y[sf]-y[sg]-
+[epsg]--[sf]--[epsg]--[sf]--[epsg]-f-[EPsg]--d----------||
+[qisg]---i--[sg][qish]-i[sf]-i[sg]-[9ysg]---y--[sg][9ysh]-y[sf]-y[sg]-
+[epsg]--[psf]--[epsg]--[psf]--[epsg]-f-[EPsg]--d--------[EiPd]-[tosf]-
+[qisg]---i--l[qish]-i[sf]-i[sg]-[9ysg]---y--[sg][9ysh]-y[sf]-y[sg]-
+[8tosg]--[osf]--[8tosg]--[osf]--[8tosg]-f-[^EPsg]--[Psf]--[^EPsg]--[Psf]--[^EPsg]-h-
+[qisgj]--[sgh]--[qisgj]--[sgh]--[qisgj]-h-[EPdgJ]-----[sgj]---------
+[4qsgjl]---i---[qsgJ]---[9ysgj]---[8tsfh]---[sfh]---[sfh]-os[6epsg]---
+[5wPdg]---[Pdg]---[Pdg]--w[Pdg][6epsg]--[^EPdg]---[Pdg]---[Psg]---[Psg]-E-
+[4qsgjl]---i---[qsgJ]---[9ysgj]---[8tsfh]---[sfh]--[sgh][8tsfh]---[6epsg]---
+[5wPdg]---[Pdg]---[Pdg]--w[Pdg][6epsg]--[^EPdg]---[Pdg]---[Psg]-------
+[qisg]---qisg[qish]-i[sf]-i[sg]-[9ysg]---ysgl[9ysh]-y[sf]-y[sg]-
+[6epsg]--[psf]--[6epsg]--[psf]--[6epsg]-f-[^EPsg]--d--------[EiPd]-[tosf]-
+[qisg]---i--[sg][qish]-i[sf]-i[sg]-[9ysg]---y--l[9ysh]-y[sf]-y[sg]-
+[6epsg]--[psf]--[6epsg]--[psf]--[6epsg]-f-[^EPsg]--d--------[EiPd]-[tosf]-
+[qisg]---i-gl[qidgJl]-i[sgj]-i[sg]-[9ysg]---y--[sg][9ysh]-y[sf]-y[sg]-
+[8tosg]--[osf]--[8tosg]--[osf]--[8tosg]-h-[^Esgj]--[sgh]--[^Esgj]--[sgh]--[^Esgj]-h-
+[^EdgJ]-----[sgj]---------[4qsgjl]---i---[qsgJ]-i-[9sgj]-y-
+[8tsfh]---[sfh]-t[sgh][8tsfh]---[6epsg]---[5wPdg]---[Pdg]---[Pdg]--w[Pdg][6epsg]--
+[^EPdg]---[Pdg]-E-[Psg]-E[Ps]-E[EPsd]-[4qsgjl]---i-sg[qisgJ]-iq[9ysgj]-y-
+[8tsfh]---[sfh]-t[sgh][8tsfh]---[6epsg]---[5wPdg]---[Pdg]---[Pdg]--w[Pdg][6epsg]--
+[^EPdg]---[Pdg]---[Psdg]---[Psdg]Eo-[qisg]---i--[sg][qish]-i[sf]-i[sg]-
+[9ysg]---y-sg[9ysh]-y[sf]-y[sg]-[6esg]---e--[sg][6esh]-e[sf]-e[sg]-
+[^EPsg]-i[Psg]-i[Psg]-i[Psg]-iPPsg[qisgjl]---[sg]-i-[idgJl]-i[sgj]-i[sgh]i
+[9ysgjl]---[sg]-y-[yshl]-y[sf]-y[sg]y[8tosg]--[osf]--[8tosg]--[osf]--[8tosg]-f-
+[^Esgj]--[sgh]--[^Esgj]--[sgh]--[^Esgj]-h-[^EdgJ]-----------[EiPd]-[tosf]-
+[4qsgjl]---i---[qsgJ]-i-[9sgj]-y-[8tsfh]---[sfh]-t[sgh][8tsfh]---[6epsg]---
+[5wPdg]---[Pdg]---[Pdg]--w[Pdg][6epsg]--[^EPdg]---[Pdg]-E-[Psg]-E[Ps]-E[EPsg]-
+[4qsgjl]---i--[sgJl][qisgj]-iq[9ysgjl]-y-[8tsfh]---[sfh]-t[sgh][8tsfh]---[6epsg]---
+[5wPdg]---[Pdg]---[Pdg]--w[Pdg][6epsg]--[^EPdg]---[Pdg]---[Psg]-------
+[qisg]---i--[sg][qish]-i[sf]-i[sg]-[9ysg]---y-gl[9ysh]-y[sf]-y[sg]-
+[epsg]--[sf]--[epsg]--[sf]--[epsg]-f-[EPsg]--[iPdg]----------

@@ -1,0 +1,3 @@
+# judul: Danza Kuduro (Don Omar)
+# bpm: 512
+[^qET]i-P|iP-S-S-s-S|[$*QE]T-I|TI-P-P-O-O-[!*WT]O-S|OS-g-g-D-D-[%(Wt]Y-O|YO-s-s-s-S|[^qET]i-P|iP-S-S-s-S|[$*QE]T-I|TI-P-P-O-O-[!*WT]O-S|OS-g-g-D-D-[%(Wt]Y-O|YO-s-s-s-S|!*|!*|[!W]-[!E]*T![*Y]-!T^E|^E|[^W]-[^E]ET^[EY]-^T$Q|$Q|[$i]-[$i]Qi$[Qi]-$Y%W|%W|[%T]-[%T]WT%[WY]-%T!*|!*|[!W]W[!E]*T![*Y]-!T^E|^E|[^W]W[^E]ET^[EY]-^T$Q|$Q|[$i]i[$i]Qi$[Qi]-$Y%W|%W|[%T]-[%T]WT%[WY]-%T!*|!*|[!WO]-[!EP]*[TS]![*YD]-![TS]^E|^E|[^WO]-[^EP]E[TS]^[EYD]-^[TS]$Q|$Q|[$ig]-[$ig]Q[ig]$[Qig]-$[YD]%W|%W|[%TS]-[%TS]W[TS]%[WYD]-%[TS]!*|!*|[!WO][WO][!EP]*[TS]![*YD]-![TS]^E|^E|[^WO][WO][^EP]E[TS]^[EYD]-^[TS]$Q|$Q|[$ig][ig][$ig]Q[ig]$[Qig]-$[YD]%W|%W|[%TS]-[%TS]W[TS]%[WYD]-%[TS]

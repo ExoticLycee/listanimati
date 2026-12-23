@@ -1,0 +1,35 @@
+# judul: Hes a Pirate
+# bpm: 414
+d-dd-dd-ddddd-dd
+-dd-dddd[29d]-dd-d[29d]-
+d[29d]ps[9yipd]-[9yipd][9y][ipd][8tpsf][^EPdg]-[^EPdg][^E][Pdg][^Edh]
+[6epsf]-[6epsf][6e][pd][6es][9yps][pd][9y][9y]p[9ys][^EiPd]-[^EiPd][^E]
+[Pd][^EPf][4qpsg]-[4qpsg][4q][sg][4qsh][8tsf]-[8tsf][6e][pd][6es][9yipd]-
+[9y][9y]p[9ys][9yipd]-[9yipd][9y][pd][9ypg][^EPdh]-[^EPdh][^E][dh][^Edj]
+[5wdhJ]-[5wdhJ][5w][gj][5wfh][9ygj]d[9y][9y]d[9yf][^EPdg]-[^EPdg][^E]
+[Pdh][^E][9ydgj]d[9y][9y]d[9yg][6epSf]-[6epSf][6e][Pg][6ePd][6epSf]-
+[6e][6e]j[6el][9ygjz]-[9ygjz][9y][gjz][9yjlx][^EJzc]-[^EJzc][^E][Jzc][^Ezv]
+[6ejlx]-[6ejlx][6e][jz][6ehl][9yjl][jz][9y][9y]j[9yl][^EgJz]-[^EgJz][^E]
+[Jz][^EJx][4qjlc]-[4qjlc][4q][lc][4qlv][8thlx]-[8thlx][6e][jz][6el][9ygjz]-
+[9y][9y]j[9yl][9ygjz]-[9ygjz][9y][jz][9yjc][^EJzv]-[^EJzv][^E][zv][^Ezb]
+[5wzvB]-[5wzvB][5w][cb][5wxv][9ycb]z[9y][9y]z[9yx][^EJzc]-[^EJzc][^E]
+[Jzv][^E][9ycb]z[9y][9y]z[9yc][6ejLx]-[6ejLx][6e]z[6el][9yjz]-
+[9yjz]-[8tjlx]-[8tlzc]-[8tc]c[^EJzv]-[6ezcb]-[6e][6e][jc][6ejz]
+[6ej]-[6e][6e]-[6e][5wzvB]-[5w][5w][Jv][5wJz][5wJ]-[5w][5w]
+-[5w][6epf]f[6e][6eipd]-[6e][6epSg]-[6e][6e]g[6eh][9ydgj]-
+[9ydgj][9y][dgj][9y][9ydgJ][dgj][9y][9y][9y][9y][8tsfh]-[8tsfh][8t][sfh][8t]
+[qisfh][sgj][qi][qi][qi][qi][9ydgj]-[9ydgj][9y][dgj][9y][9ydgJ][dgj][9y][9y]
+[9y][9y][6eSfh]-[6eSg][6e][pf][6e][9yipd]-[9y][9y]d[9yf][9ypdg]-
+[9y][9y]h[9yj][8tosh]-[8tosg][8t][8tosf][8t][qipsg]-[qipsh][qi][qipsj][qi]
+[8tsfh]-[8t][8t][8tg][8th][qisgj]-[qi][qi][qih][qig][6eSf]-[6eSg][6e]
+[6eSf][6e][9yipd]-[9y][9y]f[9ys][9yipd]-[9y][9y]z[9yx][9yjzc]-
+[9y][9y]x[9yc][8tlv]-[8tlc][8t][lv][8t][qicb]-[qilv][qi][qilc][qi]
+[^EgJz]-[^E][^E][^Ez][^Ex][9yjzc]-[9yjzv][9y][9yzb][9y][5wJzB]-[5wJz][5w]
+[5wJv][5w][6ejc]-[6e][6e][6ev][6ex][6ejz]-[6e][6e][6ex][6eL][9yzcb]-
+[9y][9y][9y][9y][5wzvB]-[5w][5w][5w][5w][qilcb]-[qilcb][qi][lcb][qi]
+[8tlxb][lxv][8t][8t][8t][8t][5wJzv]-[5w][5w][5w][5w][6ejzc]-[6e][6e]
+[6e][6e][6ejLx]-[6ejzc][6e][6ejLx][6e][9yjx]z[9y][9ydz][9yfx][9ygc][9yjzcb]-
+[9y][9ydz][9yfx][9ygc][^EJzcB]-[^E][^Edz][^Efx][^Egc][qijlcb]-[qijlcb][qi][qilcbm][qi]
+[8tjlxb][hv][8t][8t][8t][8t][5whJzv]-[5w][5w][5w][5w][6egjzc]-[6e][6e]
+[6e][6e]{0.942}[6efjLx]-{0.87}[6egjzc]{0.833}[6e]{0.797}[6efjLx]{0.761}[6e]{0.725}[9ydgjz]--{0.58}[9y][9y][9y]{0.435}[29d]-
+----------

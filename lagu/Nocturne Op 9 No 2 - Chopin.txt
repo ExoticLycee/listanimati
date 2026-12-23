@@ -1,0 +1,29 @@
+# judul: Nocturne Op 9 No 2 - Chopin
+# bpm: 480
+P---[@h]---[wY]---[EYo]---(-||[Wyg]---[ryOh]---[@g]---[wY]---[EYo]---[2D]---[wY]---[EYoP]---[1h]---[wu]---[Euod]sPs
+[8l]---[wu]---[tuPh]---[4J]---[qT]---[ETu]---[4H]---[qt]---[Wtih]---[^g]---[qy]---[EyO]---[7h]---[wi]---[yiod]---[8D]---
+[wY]---[tYo]---[6s]---[QY]---[tYI]---[^P]---[qYz]---[EYOl]---[^J]-H-[qyh]-H-[EOs]-d-[@D]---[wY]---[EYo]---(---[wY]---
+[EYoP]---[(h]---[wY]---[EYo]---[(g]-h-[Wyg][gh]f-[ryOg]-h-[(g]---[wYD]---[EYo]---9-g-[wYD][Dg]d-[EYoD]-g-[8h]-a-[wus]-S-[Euos]-g-
+[8f]-H-[wuh]-L-[tuPl]-h-[4J]---[qT]---[ETu]---[4H]---[qt]---[Wtih]---[^g]hgh[qyg]hgh[EyOg]hgh[7f]gh-[wih]---[yiod]---[8D]---
+[wY]---[tYo]---[6s]---[QY]---[tYI]---[^P]---[qYz]---[EYOl]---[^J]-H-[qyh]-H-[EOH]sd-[@D]---[wY]---[EYo]---(---[wYd]---
+[EYoD]---[^g]---[qy]---[Eyi]---[^h]---[qy]---[Eyig]---[6g]---[qt]---[ti]---[6s]---[qt]---[ti]---[%D]---[(tD]---[WtYD]---
+[%D]---[(rd]-D-[WrYg]--D[@D]---[wY]---[EYo]---[(P]---[wY]---[EYo]---[3J]---[0T]---[ETo]---[3j]---[0t]---[Etoh]---[4pg]---
+[qY]---[tYp]---[5Pd]---[wy]---[EyP]---[1oD]---[wY]---[tYo]---[4pd]---[qYps]---[tYipd]---[EyiP]---[eYIa]---[Wua]---[wuPs]---[qtYips]---
+[EiOd]---[@o]P-D[wYh]---[EYop]-P-[(a]-P-[WyS]-d-[EyOh]--g[(g]---[wY]---[EYoD]---9-g-[wYD][Dg]d-[EYoD]-g-[8h]-a-[wus]-S-[Euos]-g-
+[8f]-H-[wuh]-L-[tuPl]-h-[4J]---[qT]---[ETu]---[4H]---[qt]---[Wtih]---[^g]hgh[qyg]hgh[EyOg]hgh[7f]gh-[wih]---[yiod]---[8D]---
+[wY]---[tYo]---[6s]---[QY]---[tYI]---[^P]---[qYz]---[EYOL]---[^l]kJj[qyH]gda[EyOP]dh[Dg][@D]---[wY]---[EYo]---(---[wYd]---
+[EYoD]---[^g]---[qy]---[Eyi]---[^h]---[qy]---[Eyig]---[6g]---[qt]---[ti]---[6s]---[qt]---[ti]---[%D]--D[(t]-D-[WtY]D--
+[%D]---[(rd]-D-[WrYg]--D[@(D]---[wY]---[EYo]---[@(P]---[wY]---[EYo]---[3J]---[0T]---[ETo]---[3j]---[0t]---[Etoh]---[4pg]---
+[qY]---[tYp]---[5Pd]---[wy]---[EyP]---[1oD]---[wY]---[tYo]---[4pd]---[qYps]---[tYipd]---[EyiP]---[eYIa]---[Wua]---[wuPs]---[qtYips]---
+[EiOd]---[@o]P-D[wYh]---[EYop]-P-[(a]-P-[WyS]-d-[EyOh]--g[(g]---[wY]---[EYoD]---[9D]-g-[wYDg]D[dg]-[EYoD]-g-[8h]-a-[wus]-S-[Euos]-g-
+[8f]-H-[wuh]-L-[tuPl]-h-[4hJ]---[qT]---[ETu]---[4H]---[qt]---[Wtih]---[^g]hgh[qyg]hgh[EyOg]hgh[7f]gh-[wih]---[yiod]---[8D]---
+[wY]---[tYo]---[6s]---[QY]---[tYI]---[^P]-z-[qY]-L-[EYOl]-k-[^J]-j-[qyH]-p[Ps][EyOS]dh[Dg][@D]---[wY]---[EYo]---(---[wY]---
+[EYo]---[@D]---[WrY]---[rYO]---[(g]---[WrYD]---[rYOg]---[@h]---[wY]---[EYo]---(---[wY]---[EYo]---[@D]---[WrY]---[rYO]---
+(-g-[WrYD]-g-[rYOD]-g-[@h]---[wEY]---[EYog]DdD[(Z]---[wYz]---[EYol]---[(J]---[qy]---[EOj]---[(H]---[qys]---[EOd]---[(D]---
+[wYg]-D[Dg][Eod]-D-[6D]-v-[qYc]-Z-[tYiz]-l-[^k]---[qYJ]---[EYOj]---[^j]-H-[qyH]-h-[EyOh]--g[@D]---[wY]---[EYo]---(---[wY]---
+[EYo]---[%D]---[(Wr]---[WrY]---[rYO]-gD[WrYg]-D-[(Wrg]Dg-[@D]---[wY]---[EYo]---(---[wY]---[EYo]---[%D]---[(WO]-P-[WrYOP]O[oP]-
+[rYO]-a-[WrYD]-H-[(WrZ]--c[@v]---[wYZ]---[EYoZ]---6---[wYz]---[tYilm]---[^kn]---[qEYJB]---[EYOjb]---[7HV]---[wihv]---[yiodz]---[8DZ]---
+[wYZ]---[to]---6---[qtYgc]---[tYilm]---[^kn]--^--q--W--y--E--i--O--[dJB]-------------------
+----{0.583}nBmb{0.667}nBmb{1}nBmbnBmb{1.167}nBmbnBmbnBmb{1.333}nBmbnBmbnBmbnBmbnBmb{0.834}nBzmBbVv{0.583}czZl
+{0.333}JHsd{1.002}[@oD]---[EP]---[^h]---[(oD]---[EP]---[^h]---[@oD]---[EP]---[^h]---[(oD]{0.989}---[EP]---{1.002}[^h]---[(EoD]-----------
+[YPhZ]-----------{0.333}[@^wY]----------------------
